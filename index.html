@@ -293,6 +293,14 @@ footer{padding:28px 0; color:var(--muted); font-size:.88rem}
 @keyframes flip{0%{transform:rotateX(-92deg); opacity:.2}100%{transform:rotateX(0); opacity:1}}
 @media (prefers-reduced-motion:reduce){ .flap li span{animation:none !important} }
 @media (max-width:560px){ .flap-cols{display:none} .flap li{grid-template-columns:1fr; gap:0; margin-bottom:8px} .flap li .f-name{border-radius:5px 5px 0 0} .flap li .f-stat{border-radius:0 0 5px 5px} .flap li span{font-size:.82rem; padding:7px 10px} }
+
+/* contact bookend: same navy as hero in both themes */
+.contact{background:radial-gradient(800px 420px at 15% 100%, #17304D 0%, transparent 60%), #0E1A2B !important; color:#E6ECF5}
+.contact h2{color:#FFFFFF !important}
+.contact p{color:#9DAAC0 !important}
+.contact .links a{background:rgba(255,255,255,.06) !important; color:#FFFFFF !important; border:1px solid rgba(255,255,255,.12)}
+.contact .links a small{color:#9DAAC0; opacity:1}
+.contact .links a:hover{border-color:#F2C14E}
 </style>
 </head>
 <body>
@@ -321,7 +329,7 @@ footer{padding:28px 0; color:var(--muted); font-size:.88rem}
         </div>
         <h1>Sarathkumar Shanmugam</h1>
         <p class="ticker" aria-label="Product Lead, Tech Lead, Senior Full-Stack Developer"><span id="role" aria-hidden="true">Product Lead</span><span class="caret" aria-hidden="true"></span></p>
-        <p class="role">Product Lead and hands-on full-stack engineer. I build and ship web platforms with React.js, Next.js, Node.js and AWS, and lead the small teams that run them.</p>
+        <p class="role">I build and ship web platforms with React.js, Next.js, Node.js and AWS, and lead the small teams that run them.</p>
         <p class="where">7 years at E2 Infosystems, promoted four times from trainee to lead. Based in Salem, Tamil Nadu, open to relocation or remote work.</p>
         <div class="cta">
           <a class="btn" href="#contact">Contact me</a>
@@ -632,7 +640,7 @@ footer{padding:28px 0; color:var(--muted); font-size:.88rem}
       <dl class="skills">
         <dt>Frontend</dt><dd>React.js, Next.js, Redux, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, responsive design</dd>
         <dt>Backend</dt><dd>Node.js, NestJS, Express.js, REST APIs, WebSocket, microservices, system design, live video streaming (FFmpeg)</dd>
-        <dt>Data</dt><dd>MySQL, MariaDB, Amazon Aurora, MongoDB, DynamoDB</dd>
+        <dt>Databases</dt><dd>MySQL, MariaDB, Amazon Aurora, MongoDB, DynamoDB</dd>
         <dt>Cloud and DevOps</dt><dd>AWS (Lambda, ECS, Cognito, S3, SES, SNS, SQS), AWS CDK, Docker, Kubernetes, GitHub Actions, Jenkins</dd>
         <dt>Quality and security</dt><dd>Jest, React Testing Library, Sentry, SonarQube, OWASP Dependency-Track, AES + RSA payload encryption</dd>
         <dt>AI-assisted development</dt><dd>Claude Code, Cursor, Model Context Protocol (MCP), ChatGPT</dd>
