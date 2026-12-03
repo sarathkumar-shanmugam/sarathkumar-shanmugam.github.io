@@ -7,7 +7,7 @@ Personal portfolio of **Sarathkumar Shanmugam**, Product Lead and hands-on full-
 ## What's on the site
 
 - A "Shipped" board of seven client products I've helped build, including INSITE (live in all 50 US states) and Tango Belt (TIME's Best Inventions 2026)
-- Recent delivery highlights: 25% lower AWS spend, 15+ Lambda functions upgraded from Node.js 8/10 to 24, Sentry and push-notification log retrieval, end-to-end API encryption
+- Recent delivery highlights: 15+ Lambda functions upgraded from Node.js 8/10 to 24, Sentry and push-notification log retrieval, end-to-end API encryption
 - Career timeline from trainee (2019) to Product Lead (2026), plus hiring and training work
 - Detailed project pages with illustrative UI mockups
 - Verifiable Claude Academy certifications
